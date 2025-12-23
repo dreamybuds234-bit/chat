@@ -1,4 +1,4 @@
-Respon1: "âš ï¸ Waspada penipuan! Pastikan membeli app resmi Editin Foto hanya di <a href="https://editinfoto.site/editinfoto" target="_blank" rel="noopener noreferrer" style="color:#1a73e8;">editinfoto.site/editinfoto</a>"
+Respon1: "🚨 Waspada penipuan! Pastikan membeli app resmi Editin Foto hanya di <a href="https://editinfoto.site/editinfoto" target="_blank" rel="noopener noreferrer" style="color:#1a73e8;">editinfoto.site/editinfoto</a>"
 URL: https://gemini.google.com/share/e14e79f66582
-Versi: v1.0
+Versi: 1.0
 Update: "Fitur Baru! Kamar Pas dan Ubah Angle (di menu foto model)"
